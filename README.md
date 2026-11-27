@@ -1,20 +1,21 @@
-<h1 align="center">Hi 👋, I'm C0d3lne</h1>
-<h3 align="center">Passionate about Technology, software development, engineering, entrepreneurship</h3>
+# 💫 About Me:
+🔭 I’m currently working on Toolsy<br>🌱 I’m currently learning GUI Development & Automation<br>⚡ Fun fact I had a pet lamb BAAHHH
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=c0d3lne&label=Profile%20views&color=5a81b5&style=flat" alt="c0d3lne" /> </p>
 
-- 🔭 I’m currently working on [Toolsy](https://github.com/c0d3lne/Xncac)
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=c0d3lne&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=c0d3lne&theme=blue_navy&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=c0d3lne&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🌱 I’m currently learning **GUI Development & Automation**
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=c0d3lne&theme=blue_navy&no-frame=false&no-bg=true&margin-w=4)
 
-- ⚡ Fun fact **I had a pet lamb *BAAHHH***
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+---
+[![](https://komarev.com/ghpvc/?username=c0d3lne&icon=4&color=1)](https://visitcount.itsvg.in)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=c0d3lne&show_icons=true&theme=cobalt&title_color=5a81b5&text_color=dee1e3&locale=en" alt="c0d3lne" /></p>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
